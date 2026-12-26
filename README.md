@@ -4,7 +4,7 @@ I'm a robotics engineer and M.Sc. student in Robotics and Automation at TH Degge
 
 ## Projects
 
-- **[UR5 Color Sorting](https://github.com/sawsaw2/ur5-color-sorting):** a robot arm sorts cubes by color in Gazebo and CoppeliaSim, with a comparison of the two simulators
+- **[UR5 Sorting and Pick-and-Place](https://github.com/sawsaw2/ur5-color-sorting):** a robot arm sorts cubes by color and carries one over a wall on an optimized path, compared in Gazebo and CoppeliaSim
 - **[TurtleBot3 V2V Convoy](https://github.com/sawsaw2/turtlebot3-v2v-convoy):** three robots map with SLAM and drive in a convoy over an emulated radio
 - **[Grad-CAM vs. Random Masking](https://github.com/sawsaw2/gradcam-vs-random-masking):** a study of whether Grad-CAM finds the image regions that matter to a classifier
 - **[Warehouse Multi-Agent Simulation](https://github.com/sawsaw2/warehouse-multi-agent-simulation):** robots negotiate charging slots in an AnyLogic model
